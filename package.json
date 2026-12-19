@@ -1,0 +1,31 @@
+{
+  "name": "bot-vegano",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bot do Telegram que diz se um produto é vegano, pelo nome, pelo código de barras ou pela foto do rótulo.",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prints": "tsx scripts/gerar-prints.ts",
+    "scanner": "node scripts/atualizar-scanner.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@tesseract.js-data/por": "^1.0.0",
+    "grammy": "^1.48.0",
+    "sharp": "^0.35.6",
+    "tesseract.js": "^7.0.0",
+    "tsx": "^4.23.16"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

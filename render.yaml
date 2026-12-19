@@ -1,0 +1,16 @@
+# Blueprint do Render: em render.com, New > Blueprint e escolha este repositório.
+# O único valor pedido na criação é o TELEGRAM_TOKEN, que o @BotFather dá.
+services:
+  - type: web
+    name: bot-vegano
+    runtime: node
+    plan: free
+    region: virginia
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: TELEGRAM_TOKEN
+        sync: false
