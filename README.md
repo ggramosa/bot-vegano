@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/NOME_DO_BOT"><strong>Conversar com o bot</strong></a>
+  Ainda não publicado no Telegram. <a href="#rodar-no-computador"><strong>Veja como rodar no seu computador</strong></a>
 </p>
 
 <p align="center">
